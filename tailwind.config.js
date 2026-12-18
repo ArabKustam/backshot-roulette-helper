@@ -23,3 +23,4 @@ export default {
   },
   plugins: [],
 } 
+// note: verified compatibility check
